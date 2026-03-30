@@ -21,7 +21,7 @@ morph = pymorphy3.MorphAnalyzer()
 KEEP_ORIGINAL_POS = {'PREP', 'CONJ', 'PRCL', 'INTJ', 'NPRO', 'ADVB'}
 
 def normalize_text(text):
-    """Приводит части речи к нормальной форме."""
+    """Приводит знаменательные части речи к нормальной форме."""
     if not text:
         return ""
     words = text.split()
